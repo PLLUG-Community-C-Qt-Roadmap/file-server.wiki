@@ -1,7 +1,8 @@
 Welcome to the file-server wiki!
 
 #Introduction
-	file-server is a simple web server application that allows preview of content of certain folder and its subfolders on a server. For every folder inside a root folder application generates HTML file that contains table of folders and files. Generated file is sent over HTTP, so user is able to preview folder contents in his browser knowing address/port of file-server app.
+
+file-server is a simple web server application that allows preview of content of certain folder and its subfolders on a server. For every folder inside a root folder application generates HTML file that contains table of folders and files. Generated file is sent over HTTP, so user is able to preview folder contents in his browser knowing address/port of file-server app.
 
 #Supported features
 
