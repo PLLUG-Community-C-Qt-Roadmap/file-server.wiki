@@ -8,7 +8,7 @@ It includes following:
 #Queries to the web server  
 
 In our program we will run the server using --port and --dir parameters, e.g.
->file-server --port 8080 --dir C:\  
+>`>file-server --port 8080 --dir C:\`  
    
 This means , the cliennt should type _ip-address:port_ in browser`s address bar , e.g.  
 
