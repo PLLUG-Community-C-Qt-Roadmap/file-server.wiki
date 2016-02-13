@@ -6,4 +6,4 @@
 | about        | --about               | output README information |
 | port,< port >                | --port< port >                 | the TCP/IP port that the server instance should use to connect to clients <br>the default value is ???       |
 | dir,< path >            | --dir< path >                | root folder that will be available on server  |
-| dpermission< enable,disable >           | --dpermission<br>< enable,disable >  | enable\disable ability to download files <br>the default value is "enable"  |
+| dpermission<br>< enable,disable >           | --dpermission<br>< enable,disable >  | enable\disable ability to download files <br>the default value is "enable"  |
