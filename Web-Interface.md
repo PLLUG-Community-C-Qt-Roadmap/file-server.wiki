@@ -1,5 +1,3 @@
-#Web Interface
-
 This section provides explanation to the server work and data exchange with clients (browsers). 
 It includes following:
   
