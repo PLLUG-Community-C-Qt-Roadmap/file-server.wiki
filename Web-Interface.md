@@ -55,7 +55,7 @@ In case user enters non-existing URL the server sends a 404-response:
 >`<html>`  
 >`<head><title>404 Not Found</title></head>`  
 >`<body>`  
->`<h2>Page Not Found</h2>` 
+>`<h2>Page Not Found</h2>  `   
 >`</body>`  
 >`</html>`  
 
