@@ -9,7 +9,9 @@ You can download Balsamiq Mockups 3 right here:
 Download PLLUG file-server mockup here:
 
 ##Icons
-You can download icons for file-server from 
+Icons for folders and documets:
+![http://www.flaticon.com/free-icon/blank-document_68819](http://www.flaticon.com/free-icon/blank-document_68819)
+You can download more icons for file-server from:
 
 [http://www.flaticon.com/packs/](http://www.flaticon.com/packs/)
 
