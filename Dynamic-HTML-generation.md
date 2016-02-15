@@ -10,7 +10,7 @@ Download PLLUG file-server mockup here:
 
 ##Icons
 Icons for folders and documets:
-![http://www.flaticon.com/free-icon/blank-document_68819](http://www.flaticon.com/free-icon/blank-document_68819)
+
 You can download more icons for file-server from:
 
 [http://www.flaticon.com/packs/](http://www.flaticon.com/packs/)
