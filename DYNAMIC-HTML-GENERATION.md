@@ -1,0 +1,21 @@
+#Balsamiq Mockups
+
+Balsamiq Mockups is a very comfortable rapid wireframing tool that helps you Work Faster & Smarter. It reproduces the experience of sketching on a whiteboard, but using a computer. You can generate your new ideas, edit previous mockups and delete old ones.
+
+##Getting started
+
+You can download Balsamiq Mockups 3 right here:
+
+    https://balsamiq.com/
+
+##File-server mockup
+Download PLLUG file-server mockup here:
+
+#Icons
+You can download icons for file-server from 
+
+    http://www.flaticon.com/packs/
+
+
+
+
