@@ -34,11 +34,11 @@ Switching to another directory means that URL should change , adding _another-di
 
 >_ip-address:port//root-directory/another-directory_   
 
-When user wants to get information about the regular file URL should look like this:  
+When user wants to get a detailed information about the regular file , URL should look like this:  
 
->_ip-address:port//root-directory/another-directory/example-file_  
+>_ip-address:port//root-directory/another-directory/example-file.info_  
 
-If user wants to download file a new page with a following URL should be opened:  
+If user wants to download file , a new page with a following URL should be opened:  
 
 >_ip-address:port//root-directory/another-directory/example-file_/download  
 
