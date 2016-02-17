@@ -1,9 +1,10 @@
 #### This table describes the configuration options you can use from command line or configuration file.
 
-| Command in configuration file| Command from command line| Description   |
+| Command in configuration <br>file| Command from command line| Description   |
 | ---------------------------- |:------------------------:| -------------:|
-| _this command cannot be set in a file_ | --config< configfile >   | read options from config file |
+| _this command cannot be set in a file_ | --config< configfile >   | Read options from config file |
 | about        | --about               | output README information |
-| port,< port >                | --port< port >                 | the TCP/IP port that the server instance should use to connect to clients <br>the default value is ???       |
-| dir,< path >            | --dir< path >                | root folder that will be available on server  |
-| dpermission<br>< enable,disable >           | --dpermission<br>< enable,disable >  | enable\disable ability to download files <br>the default value is "enable"  |
+| port,< port >                | --port< port >                 | The TCP/IP port that the server instance should use to connect to clients <br>The default value is ???       |
+| dir,< path >            | --dir< path >                | Root folder that will be available on server  |
+| dpermission,<br>< enable,disable >           | --dpermission<br>< enable,disable >  | Enable\disable ability to download files <br>The default value is "enable"  |
+| fsize,<br>< bytes, kilobytes,<br> megabytes, auto >|--fsize<br>< bytes, kilobytes,<br> megabytes, auto > | Specify the file size displaying mode <br>The default value is "bytes"  |
