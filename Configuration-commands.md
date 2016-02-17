@@ -8,6 +8,6 @@
 | dir,< path >            | --dir< path >                | Root folder that will be available on server  |
 | dpermission,<br>< enable,disable >           | --dpermission<br>< enable,disable >  | Enable\disable ability to download files <br>The default value is "enable"  |
 | fsize,<br>< bytes, kilobytes,<br> megabytes, auto >|--fsize<br>< bytes, kilobytes,<br> megabytes, auto > | Specify the file size displaying mode <br>The default value is "bytes"  |
-| vicon, < true, false> | --vicon, < true, false> | Visability of displaying icon column <br>The default value is "false" |
-| vsize, < true, false> | --vsize, < true, false> | Visability of file size column <br>The default value is "false" |
-| vinfo, < true, false> | --vinfo, < true, false> | Visability of detailed information column <br>The default value is "false" |
+| vicon, < true, false> | --vicon, < true, false> | Visibility of displaying icon column <br>The default value is "false" |
+| vsize, < true, false> | --vsize, < true, false> | Visibility of file size column <br>The default value is "false" |
+| vinfo, < true, false> | --vinfo, < true, false> | Visibility of detailed information column <br>The default value is "false" |
