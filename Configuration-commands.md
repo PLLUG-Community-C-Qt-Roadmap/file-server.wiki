@@ -1,6 +1,6 @@
 #### This table describes the configuration options you can use from command line or configuration file.
 
-| Command in configuration <br>file| Command from command line| Description   |
+| Command in configuration file| Command from command line| Description   |
 | ---------------------------- |:------------------------:| -------------:|
 | _this command cannot be set in a file_ | --config< configfile >   | Read options from config file |
 | about        | --about               | output README information |
