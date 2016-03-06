@@ -5,7 +5,7 @@ Also in every folder we will be able to go back in parent directory(the same in 
 Every file will have its size and information page.
 
 In information page there will be info about creation of the file, last modification of the file, its size, hash(sha1), md5. Also in info page we will be able to download file too.
-
+To get styles, colors, fonts we will use CSS.
 If you are interested in more information, you can see file-server directories and information page mock ups:
 
 1)directories - https://github.com/PLLUG/file-server/blob/master/Design/file-server.png
