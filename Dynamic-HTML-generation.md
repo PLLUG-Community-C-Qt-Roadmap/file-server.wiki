@@ -4,10 +4,9 @@ In our parent directory there will be more folders and/or files to download.
 Also in every folder we will be able to go back in parent directory(the same in info. page)
 Every file will have its size and information page.
 
-In information page there will be info about creation of the file, last modification of the file, its size, hash(sha1), 
-Also in info page we will be able to download file too.
+In information page there will be info about creation of the file, last modification of the file, its size, hash(sha1), md5. Also in info page we will be able to download file too.
 
-If you are interested in more information, you can see file-server directories and information page mock ups:md5.
+If you are interested in more information, you can see file-server directories and information page mock ups:
 
 1)directories - https://github.com/PLLUG/file-server/blob/master/Design/file-server.png
 2)Information page - https://github.com/PLLUG/file-server/blob/master/Design/file-server2.png
