@@ -1,7 +1,7 @@
 
-##File-server UI.
+#File-server UI.
 
-#Interface
+##Interface
 Server starting page will consist of image, server name and parent directory.
 In our parent directory there will be more folders and/or files to download.
 Also in every folder we will be able to go back in parent directory(the same in info. page)
@@ -14,7 +14,7 @@ If you are interested in more information, you can see file-server directories a
 1)directories - https://github.com/PLLUG/file-server/blob/master/Design/file-server.png
 2)Information page - https://github.com/PLLUG/file-server/blob/master/Design/file-server2.png
 
-#Using {{mustache}} templates
+##Using {{mustache}} templates
 
 When the client get an access to the server from its own computer, our program will generate HTML code.
 To do this we will use mstch templates. So because of this we will be able to start our program from different computers.
