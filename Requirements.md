@@ -17,5 +17,8 @@ so your IDE will be able to find Boost libraries.
 In case this doesn`t help , you can try to set these variables in your CMakeLists.txt:  
 
 `set (BOOST_ROOT C:/usr/boost/include/boost-1_60)`  
-`set (BOOST_LIBRARYDIR C:/usr/boost/lib)`
+`set (BOOST_LIBRARYDIR C:/usr/boost/lib)`  
+
+It is also possible , that your IDE will not see the Boost headers. To fix it , try:  
+`set(CMAKE_INCLUDE_CURRENT_DIR ON)`
   
