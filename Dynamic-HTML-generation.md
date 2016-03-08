@@ -10,6 +10,7 @@ To get styles, colors, fonts we will use CSS.
 If you are interested in more information, you can see file-server directories and information page mock ups:
 
 1)directories - https://github.com/PLLUG/file-server/blob/master/Design/file-server.png
+
 2)Information page - https://github.com/PLLUG/file-server/blob/master/Design/file-server2.png
 
 
