@@ -3,6 +3,7 @@
 * Boost.Asio
  * http://it-ebooks.info/book/6811/
 * Introduction to CMake
+ * https://www.johnlamp.net/cmake-tutorial.html
  * https://habrahabr.ru/post/155467/
  * http://derekmolloy.ie/hello-world-introductions-to-cmake/
  * https://www.jetbrains.com/clion/help/quick-cmake-tutorial.html
