@@ -1,4 +1,4 @@
-#### This table describes the configuration options you can use from command line or configuration file.
+## This table describes the configuration options you can use from command line or configuration file.
 
 | Command in configuration file| Command from command line| Description   |
 | ---------------------------- |:------------------------:| -------------:|
@@ -12,3 +12,4 @@
 | vicon, < true, false> | --vicon< true, false> | Visibility of displaying icon column <br>The default value is "false" |
 | vsize, < true, false> | --vsize< true, false> | Visibility of file size column <br>The default value is "false" |
 | vinfo, < true, false> | --vinfo< true, false> | Visibility of detailed information column <br>The default value is "false" |
+
