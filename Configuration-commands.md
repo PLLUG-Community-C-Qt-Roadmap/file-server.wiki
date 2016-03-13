@@ -13,3 +13,22 @@
 | vsize, < true, false> | --vsize< true, false> | Visibility of file size column <br>The default value is "false" |
 | vinfo, < true, false> | --vinfo< true, false> | Visibility of detailed information column <br>The default value is "false" |
 
+#More about --dir
+Since dir parametr is obliged to be, you can set it as first parameter without call of "--dir", e.g.
+>`>file-server C:\` 
+
+instead of
+
+>`>file-server --dir C:\` 
+
+#Config file
+Config file must be located in the same folder with built solution
+
+How to run config file:
+>`>file-server --config config.cfg`
+
+Example of config file:  
+>dir=C:  
+>vinfo=true  
+>vsize=true  
+>fsize=kilobytes  
